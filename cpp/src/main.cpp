@@ -45,7 +45,13 @@ public:
 class MainActivity {
 public:
     MainActivity()
+        // Resizable, but not in a browser: there a resizable window takes the
+        // size of the canvas on the page, which may have none
+#ifdef __EMSCRIPTEN__
+        : window("MNote", 480, 760, false) {
+#else
         : window("MNote", 480, 760, true) {
+#endif
         topBar = window.createChild<TopBar>();
         topBar->orientation(LAYOUT_HORIZONTAL);
         topBar->weight(1);
