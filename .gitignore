@@ -41,3 +41,7 @@ project.properties
 *.ipr
 *~
 *.swp
+
+# CMake build folders
+/build/
+/build-web/

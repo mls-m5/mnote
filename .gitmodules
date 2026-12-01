@@ -1,0 +1,3 @@
+[submodule "cpp/lib/matgui"]
+	path = cpp/lib/matgui
+	url = git@github.com:mls-m5/matgui.git
